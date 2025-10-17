@@ -1,0 +1,22 @@
+# Pokemon Merchant - Dependencias
+# Python 3.11+
+
+# AI / Gemini
+google-generativeai>=0.3.0
+
+# Web framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=15.0.1
+
+# Python MCP SDK
+mcp>=1.0.0
+
+# Data validation
+pydantic>=2.0.0
+
+# HTTP client
+httpx>=0.24.0
+
+# JSON handling
+python-json-logger>=2.0.0

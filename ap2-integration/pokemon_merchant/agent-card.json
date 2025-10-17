@@ -1,0 +1,37 @@
+{
+  "name": "pokemon_merchant",
+  "display_name": "Tienda Pokémon",
+  "description": "Merchant agent que vende Pokémon de primera generación usando el protocolo AP2",
+  "version": "1.0.0",
+  "author": "Pokemon Merchant Team",
+  "capabilities": {
+    "search": true,
+    "cart_creation": true,
+    "inventory_management": true
+  },
+  "merchant_info": {
+    "business_name": "Tienda Pokémon Gen 1",
+    "merchant_id": "pokemon-merchant-001",
+    "supported_payment_methods": [
+      "card",
+      "digital_wallet"
+    ],
+    "currency": "USD"
+  },
+  "inventory": {
+    "total_items": 151,
+    "categories": ["pokemon-gen1"],
+    "price_range": {
+      "min": 100,
+      "max": 500
+    }
+  },
+  "ap2_config": {
+    "protocol_version": "0.1",
+    "features": [
+      "cart_mandate_creation",
+      "inventory_search",
+      "real_time_stock"
+    ]
+  }
+}
